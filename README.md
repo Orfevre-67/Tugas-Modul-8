@@ -4,10 +4,12 @@ Aplikasi desktop (GUI) sederhana untuk mengelola nilai mahasiswa, dibuat dengan 
 
 **Kelompok 47**
 
-| No | Nama | NIM |
-|----|------|-----|
-| 1  | (isi nama anggota) | (isi NIM) |
-| 2  | (isi nama anggota) | (isi NIM) |
+| No |            Nama             |      NIM       |
+|----|-----------------------------|----------------|
+| 1  | Leo Jala Pratama            | 21120126130069 |
+| 2  | Muhammad Revo Hadi Riskiono | 21120126130059 |
+| 3  | Nicolay Aprilio Hutabarat   | 21120126140116 |
+| 4  | Darrel Radhitya Afadtra     | 21120126140182 |
 
 ---
 
